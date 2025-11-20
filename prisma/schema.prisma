@@ -15,16 +15,16 @@ datasource db {
 }
 
 model Barbershop {
-  id          String               @id @default(uuid())
+  id          String                 @id @default(uuid())
   name        String
   address     String
   description String
   imageUrl    String
   phones      String[]
-  services    BabrbershopService[]
+  services    BarbershopService[]
 }
 
-model BabrbershopService {
+model BarbershopService {
   id           String     @id @default(uuid())
   name         String
   description  String
